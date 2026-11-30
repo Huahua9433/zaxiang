@@ -1,0 +1,117 @@
+channel: can_arm
+joints:
+- MIT:
+    kd: 8.0
+    kp: 120.0
+  POS_VEL:
+    pos_ki: 0.5
+    pos_kp: 150.0
+    vel_ki: 0.004
+    vel_kp: 0.0125
+    vlim: 2.0
+  feedback_id: 17
+  limits:
+    pos_max: 160.0
+    pos_min: -160.0
+    ratio: 0.2
+    vlim: 0.8
+  model: 4340P
+  motor_id: 1
+  name: joint1
+  vendor: damiao
+- MIT:
+    kd: 8.0
+    kp: 120.0
+  POS_VEL:
+    pos_ki: 0.5
+    pos_kp: 150.0
+    vel_ki: 0.004
+    vel_kp: 0.0125
+    vlim: 2.0
+  feedback_id: 18
+  limits:
+    pos_max: 0.0
+    pos_min: -180.0
+    ratio: 0.5
+    vlim: 0.5
+  model: 4340P
+  motor_id: 2
+  name: joint2
+  vendor: damiao
+- MIT:
+    kd: 8.0
+    kp: 120.0
+  POS_VEL:
+    pos_ki: 0.5
+    pos_kp: 150.0
+    vel_ki: 0.004
+    vel_kp: 0.0125
+    vlim: 2.0
+  feedback_id: 19
+  limits:
+    pos_max: 0.0
+    pos_min: -180.0
+    ratio: 0.5
+    vlim: 0.5
+  model: 4340P
+  motor_id: 3
+  name: joint3
+  vendor: damiao
+- MIT:
+    kd: 2.0
+    kp: 18.0
+  POS_VEL:
+    pos_ki: 1.0
+    pos_kp: 100.0
+    vel_ki: 0.002
+    vel_kp: 0.0008
+    vlim: 1.0
+  feedback_id: 20
+  limits:
+    pos_max: 100.0
+    pos_min: -90.0
+    ratio: 1.0
+    vlim: 0.5
+  model: '4310'
+  motor_id: 4
+  name: joint4
+  vendor: damiao
+- MIT:
+    kd: 2.0
+    kp: 18.0
+  POS_VEL:
+    pos_ki: 1.0
+    pos_kp: 50.0
+    vel_ki: 0.002
+    vel_kp: 0.0008
+    vlim: 1.0
+  feedback_id: 21
+  limits:
+    pos_max: 90.0
+    pos_min: -90.0
+    ratio: 0.5
+    vlim: 0.5
+  model: '4310'
+  motor_id: 5
+  name: joint5
+  vendor: damiao
+- MIT:
+    kd: 2.0
+    kp: 18.0
+  POS_VEL:
+    pos_ki: 1.0
+    pos_kp: 50.0
+    vel_ki: 0.002
+    vel_kp: 0.0008
+    vlim: 1.0
+  feedback_id: 22
+  limits:
+    pos_max: 180.0
+    pos_min: -180.0
+    ratio: 0.3
+    vlim: 0.3
+  model: '4310'
+  motor_id: 6
+  name: joint6
+  vendor: damiao
+rate: 500

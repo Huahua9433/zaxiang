@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "station_id": "b601_dm_fixed_glass",
+  "mode": "offline_only",
+  "hardware_motion_authorized": false,
+  "model": {
+    "path": "ros2_ws/src/metrocleanerbot_description/urdf/robot.urdf",
+    "sha256": "e16dc7dd555b924aac5cbd6b51ca9e663fca81e6dda92e2abbba8a73d7013f03",
+    "reference_frame": "linear_Link",
+    "tip_frame": "end_link"
+  },
+  "hardware": {
+    "sdk_config": "third_party/reBotArm_control_py/config/arm_local.yaml",
+    "channel": "/dev/ttyACM0",
+    "transport": "dm_serial",
+    "baudrate": 921600,
+    "configured_rate_hz": 500,
+    "rate_status": "not_measured",
+    "force_sensor_channel": "can0",
+    "force_sensor_bitrate": 1000000
+  },
+  "joints": [
+    {
+      "name": "joint1",
+      "motor_id": 1,
+      "feedback_id": 17,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -160,
+          160
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint2",
+      "motor_id": 2,
+      "feedback_id": 18,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          0
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint3",
+      "motor_id": 3,
+      "feedback_id": 19,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          0
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint4",
+      "motor_id": 4,
+      "feedback_id": 20,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -90,
+          100
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint5",
+      "motor_id": 5,
+      "feedback_id": 21,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -90,
+          90
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint6",
+      "motor_id": 6,
+      "feedback_id": 22,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          180
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    }
+  ],
+  "initial_feedback": {
+    "source": "handover_20261106_user_confirmed_pose_unchanged",
+    "units": "rad",
+    "q": [
+      -0.03338,
+      -0.015068,
+      -0.039865,
+      0.005913,
+      -0.01545,
+      3.045129
+    ]
+  },
+  "fixed_axes": {
+    "linear": {
+      "value_m": null,
+      "status": "uncalibrated"
+    },
+    "servo": {
+      "value_rad": null,
+      "status": "excluded_from_arm_chain"
+    }
+  },
+  "tool": {
+    "physical_disc_diameter_m": 0.15,
+    "source": "user_measurement",
+    "effective_contact_width_m": null,
+    "tcp_parent": "link6",
+    "tcp_xyz_m": [
+      0,
+      0,
+      0.16
+    ],
+    "tcp_rpy_rad": [
+      0,
+      0,
+      0
+    ],
+    "status": "user_confirmed_uncompressed_geometry",
+    "axis_convention": "TCP +Z outward along tool axis; do not use end_link +Z"
+  },
+  "sensor": {
+    "R_link6_sensor": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "rotation_status": "source_defined_installation_check_pending",
+    "origin_link6_m": null,
+    "current_payload_calibration_status": "unverified",
+    "historical_calibration": "config/sensor_calibration.yaml"
+  },
+  "glass": {
+    "side": "front_of_column_arm_mounting_side",
+    "T_reference_glass": null,
+    "target_rectangle_m": null,
+    "normal_convention": "+Z_G from glass toward robot; reaction force positive",
+    "status": "uncalibrated"
+  },
+  "acceptance": {
+    "force_target_N": 6,
+    "hold_s": 30,
+    "sweep_speed_m_s": 0.02,
+    "minimum_region_m": [
+      0.3,
+      0.3
+    ],
+    "coverage_min": 0.95,
+    "force_peak_max_N": 9,
+    "note": "Targets only; not evidence of performance"
+  }
+}
