@@ -1,0 +1,12 @@
+{
+  "path": "data/calibrations/ft_payload_20261111_mass166g.json",
+  "sha256": "95a65b1a488916502c2ad7aa9da15b97af48ab1bf89acb927290ad70c47dfc92",
+  "mass_basis": {
+    "type": "user_specified_not_weighed",
+    "mass_kg": 0.166,
+    "original_estimate_kg": 0.16642549078273072,
+    "reason": "Installed downstream assembly cannot be weighed; user explicitly adopted 166 g"
+  },
+  "selected_at_utc": "2026-11-11T06:39:14.588179+00:00",
+  "validation_status": "not_independently_validated"
+}

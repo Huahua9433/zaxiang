@@ -1,0 +1,2617 @@
+{
+  "schema_version": 1,
+  "calibration_id": "ft_payload_20261111_merged16",
+  "created_at_utc": "2026-11-11T06:36:19.662696+00:00",
+  "status": "candidate_not_activated",
+  "sensor_config": {
+    "schema_version": 1,
+    "sensor_model": "HKVL-56A",
+    "sensor_serial": "not_visible_user_reported",
+    "firmware": null,
+    "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+    "measured_downstream_mass_kg": null,
+    "can_interface": "can0",
+    "can_id": 10,
+    "bitrate": 1000000,
+    "protocol": {
+      "verified": false,
+      "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+      "decoder_module": "force_sensor_calibration.hkvl56a",
+      "decoder_version": "hkvl56a-observed-sequence-v2",
+      "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+      "pairing_verified": false,
+      "force_scale_N_per_count": [
+        0.050031,
+        0.050031,
+        0.050031
+      ],
+      "torque_scale_Nm_per_count": [
+        0.0025,
+        0.0025,
+        0.0025
+      ],
+      "max_pair_interval_s": 0.02,
+      "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+    },
+    "R_link6_sensor": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "installation_rotation_verified": false,
+    "origin_link6_m": null,
+    "gravity_linear_m_s2": [
+      0,
+      0,
+      -9.80665
+    ],
+    "press_direction_linear": [
+      0,
+      1,
+      0
+    ],
+    "reaction_sign_verified": false,
+    "joint_mapping_verified": false,
+    "max_pair_skew_s": 0.03,
+    "max_live_age_s": 0.05,
+    "min_pose_samples": 30,
+    "max_pose_force_std_N": 0.3,
+    "max_pose_torque_std_Nm": 0.03,
+    "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+    "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+  },
+  "model_sha256": "e16dc7dd555b924aac5cbd6b51ca9e663fca81e6dda92e2abbba8a73d7013f03",
+  "joint_mapping": [
+    {
+      "name": "joint1",
+      "motor_id": 1,
+      "feedback_id": 17,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -160,
+          160
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint2",
+      "motor_id": 2,
+      "feedback_id": 18,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          0
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint3",
+      "motor_id": 3,
+      "feedback_id": 19,
+      "model": "4340P",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          0
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint4",
+      "motor_id": 4,
+      "feedback_id": 20,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -90,
+          100
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint5",
+      "motor_id": 5,
+      "feedback_id": 21,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -90,
+          90
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    },
+    {
+      "name": "joint6",
+      "motor_id": 6,
+      "feedback_id": 22,
+      "model": "4310",
+      "mapping": {
+        "sign": 1,
+        "offset_rad": 0,
+        "status": "candidate_single_pose_visual_match"
+      },
+      "legacy_limits": {
+        "values": [
+          -180,
+          180
+        ],
+        "suspected_unit": "deg",
+        "status": "not_motion_limits"
+      }
+    }
+  ],
+  "source_csv": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/poses/ft_payload_20261111_merged16.csv",
+  "source_csv_sha256": "ec2550a7befc067e0afde0aa72c3cdcfb41d8cb2c07a9479881d2362c1b93de9",
+  "source_metadata": {
+    "schema_version": 2,
+    "source_sessions": [
+      {
+        "schema_version": 1,
+        "sensor_config": {
+          "schema_version": 1,
+          "sensor_model": "HKVL-56A",
+          "sensor_serial": "not_visible_user_reported",
+          "firmware": null,
+          "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+          "measured_downstream_mass_kg": null,
+          "can_interface": "can0",
+          "can_id": 10,
+          "bitrate": 1000000,
+          "protocol": {
+            "verified": false,
+            "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+            "decoder_module": "force_sensor_calibration.hkvl56a",
+            "decoder_version": "hkvl56a-observed-sequence-v2",
+            "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+            "pairing_verified": false,
+            "force_scale_N_per_count": [
+              0.050031,
+              0.050031,
+              0.050031
+            ],
+            "torque_scale_Nm_per_count": [
+              0.0025,
+              0.0025,
+              0.0025
+            ],
+            "max_pair_interval_s": 0.02,
+            "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+          },
+          "R_link6_sensor": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "installation_rotation_verified": false,
+          "origin_link6_m": null,
+          "gravity_linear_m_s2": [
+            0,
+            0,
+            -9.80665
+          ],
+          "press_direction_linear": [
+            0,
+            1,
+            0
+          ],
+          "reaction_sign_verified": false,
+          "joint_mapping_verified": false,
+          "max_pair_skew_s": 0.03,
+          "max_live_age_s": 0.05,
+          "min_pose_samples": 30,
+          "max_pose_force_std_N": 0.3,
+          "max_pose_torque_std_Nm": 0.03,
+          "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+          "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+        },
+        "diagnostic_only": true,
+        "capture_sensor_config": {
+          "schema_version": 1,
+          "sensor_model": "HKVL-56A",
+          "sensor_serial": "not_visible_user_reported",
+          "firmware": null,
+          "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+          "measured_downstream_mass_kg": null,
+          "can_interface": "can0",
+          "can_id": 10,
+          "bitrate": 1000000,
+          "protocol": {
+            "verified": false,
+            "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+            "decoder_module": "force_sensor_calibration.hkvl56a",
+            "decoder_version": "hkvl56a-observed-sequence-v2",
+            "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+            "pairing_verified": false,
+            "force_scale_N_per_count": [
+              0.050031,
+              0.050031,
+              0.050031
+            ],
+            "torque_scale_Nm_per_count": [
+              0.0025,
+              0.0025,
+              0.0025
+            ],
+            "max_pair_interval_s": 0.02,
+            "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+          },
+          "R_link6_sensor": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "installation_rotation_verified": false,
+          "origin_link6_m": null,
+          "gravity_linear_m_s2": [
+            0,
+            0,
+            -9.80665
+          ],
+          "press_direction_linear": [
+            0,
+            1,
+            0
+          ],
+          "reaction_sign_verified": false,
+          "joint_mapping_verified": false,
+          "max_pair_skew_s": 0.03,
+          "max_live_age_s": 0.05,
+          "min_pose_samples": 30,
+          "max_pose_force_std_N": 0.3,
+          "max_pose_torque_std_Nm": 0.03,
+          "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+          "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+        },
+        "raw_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/raw/ft_raw_20261111T062041_162027Z.jsonl",
+        "raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24",
+        "decoded_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/decoded/ft_decoded_20261111T062654_483461Z.jsonl",
+        "decoded_sha256": "a8b362779478e9999a25ab9239acff418994bbbe5dfad93eac40757768cb5385",
+        "model_sha256": "e16dc7dd555b924aac5cbd6b51ca9e663fca81e6dda92e2abbba8a73d7013f03",
+        "paired_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/decoded/ft_paired_20261111T062655_322929Z.jsonl",
+        "paired_sha256": "eb65f010c7ec099c8aecf2794861a4be363c6592b03ebc6a6c6d083c38fc79d2",
+        "joint_mapping": [
+          {
+            "name": "joint1",
+            "motor_id": 1,
+            "feedback_id": 17,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -160,
+                160
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint2",
+            "motor_id": 2,
+            "feedback_id": 18,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                0
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint3",
+            "motor_id": 3,
+            "feedback_id": 19,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                0
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint4",
+            "motor_id": 4,
+            "feedback_id": 20,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -90,
+                100
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint5",
+            "motor_id": 5,
+            "feedback_id": 21,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -90,
+                90
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint6",
+            "motor_id": 6,
+            "feedback_id": 22,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                180
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          }
+        ],
+        "poses": [
+          {
+            "pose_id": 0,
+            "decoded_count": 1503,
+            "paired_count": 1494,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0,
+            "observed_duration_s": 2.983058753,
+            "paired_joint_drift_rad": 0.0,
+            "wrench_std": [
+              0.030298732172101626,
+              0.023723844529520074,
+              0.02576068175037408,
+              0.00022383028925309292,
+              0.0001119151446265471,
+              0.0005570379289266859
+            ],
+            "q_mean": [
+              0.02994537353515625,
+              -0.046730995178222656,
+              -0.034523963928222656,
+              0.00782012939453125,
+              -0.040246009826660156,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.2597497710843166,
+              1.7365512289156917,
+              -0.3736920542168619,
+              0.012489959839357082,
+              -0.09500502008032032,
+              0.004891231593038742
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 1,
+            "decoded_count": 1511,
+            "paired_count": 1502,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0179290771484375,
+            "observed_duration_s": 2.998120532,
+            "paired_joint_drift_rad": 0.0179290771484375,
+            "wrench_std": [
+              0.058369765065228556,
+              0.040191919931556394,
+              0.03264890128708581,
+              0.0024108140263115274,
+              0.004033972253274848,
+              0.0005545483154582715
+            ],
+            "q_mean": [
+              -0.07686710357666016,
+              -1.7538797401397745,
+              -0.9847308487771513,
+              0.05378183575667014,
+              -0.02269744873046875,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.0872915459387549,
+              1.6866975679094631,
+              0.6736530918774825,
+              0.008308921438082597,
+              -0.06242676431424747,
+              0.007519973368841696
+            ],
+            "rejection_reasons": [
+              "invalid/incomplete decoded frame",
+              "observed counter discontinuity"
+            ]
+          },
+          {
+            "pose_id": 2,
+            "decoded_count": 1510,
+            "paired_count": 1501,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0011444091796875,
+            "observed_duration_s": 2.997528243,
+            "paired_joint_drift_rad": 0.0011444091796875,
+            "wrench_std": [
+              0.054520316924924386,
+              0.043905380222515215,
+              0.02679750641460389,
+              0.002174566016389777,
+              0.0026583979464662225,
+              0.000976530300401659
+            ],
+            "q_mean": [
+              -0.9100103378295898,
+              -1.484893798828125,
+              -1.3540477752685547,
+              -0.08146151378105514,
+              0.01201629638671875,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.1768784463690782,
+              1.8485471212525195,
+              -0.4068810239840103,
+              0.014701865423051314,
+              -0.09624083944037166,
+              0.005469686875416348
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 3,
+            "decoded_count": 1510,
+            "paired_count": 1501,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0019073486328125,
+            "observed_duration_s": 2.996406124,
+            "paired_joint_drift_rad": 0.0019073486328125,
+            "wrench_std": [
+              0.045413640410638716,
+              0.03490520046727859,
+              0.02743158820617417,
+              0.0019925748240635695,
+              0.002420302602575078,
+              0.0008498157231680523
+            ],
+            "q_mean": [
+              -0.9405279159545898,
+              -1.6795580436355824,
+              -1.4223318099975586,
+              -0.2564120842249373,
+              0.5605783462524414,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.2237095956029158,
+              1.9866073491006124,
+              -0.4830441385742955,
+              0.012889740173217656,
+              -0.0950699533644229,
+              0.007819786808794261
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 4,
+            "decoded_count": 1506,
+            "paired_count": 1498,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.01220703125,
+            "observed_duration_s": 2.989344727,
+            "paired_joint_drift_rad": 0.01220703125,
+            "wrench_std": [
+              0.05612448053800252,
+              0.05383591519684697,
+              0.035351363369231927,
+              0.0036242152915650495,
+              0.00389161963663593,
+              0.000616632392598369
+            ],
+            "q_mean": [
+              -1.140229160222256,
+              -1.5638108565428546,
+              -1.4147207504598416,
+              -0.20016394820168754,
+              0.5530933397952641,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.310892356475276,
+              1.9806999032042742,
+              -0.5078580680907967,
+              0.01054739652870484,
+              -0.09402870493991966,
+              0.007560080106809224
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 5,
+            "decoded_count": 1508,
+            "paired_count": 1500,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.022125244140625,
+            "observed_duration_s": 2.993828075,
+            "paired_joint_drift_rad": 0.022125244140625,
+            "wrench_std": [
+              0.05122327451086123,
+              0.037304327971220325,
+              0.0336161164460913,
+              0.002212426395511412,
+              0.003431541198936665,
+              0.0007308651646431755
+            ],
+            "q_mean": [
+              -1.526092529296875,
+              -1.445002810160319,
+              -1.429579734802246,
+              0.06505069732666016,
+              0.044442176818847656,
+              1.3761730194091797
+            ],
+            "wrench_mean": [
+              -1.4334882119999748,
+              1.7607576600000236,
+              -0.3565209059999912,
+              0.012948333333333216,
+              -0.09220500000000087,
+              0.007331666666666826
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 6,
+            "decoded_count": 1506,
+            "paired_count": 1497,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0030517578125,
+            "observed_duration_s": 2.989250075,
+            "paired_joint_drift_rad": 0.0030517578125,
+            "wrench_std": [
+              0.03927177859440323,
+              0.03571982911076165,
+              0.028567059477862693,
+              0.0019480125052886617,
+              0.002022915150820733,
+              0.0012284145045518625
+            ],
+            "q_mean": [
+              -1.5264739990234375,
+              -1.806859016418457,
+              -2.390897750854492,
+              0.6830432480306886,
+              -0.02651214599609375,
+              1.3761730194091797
+            ],
+            "wrench_mean": [
+              -1.0827350080160396,
+              1.8184614168336948,
+              -0.22101202605210638,
+              0.015018370073480287,
+              -0.09818637274548878,
+              0.0039812959251836946
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 7,
+            "decoded_count": 1504,
+            "paired_count": 1494,
+            "unpaired_count": 10,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0148773193359375,
+            "observed_duration_s": 2.983545716,
+            "paired_joint_drift_rad": 0.0148773193359375,
+            "wrench_std": [
+              0.04482210669051655,
+              0.04145360731368844,
+              0.03181263769129973,
+              0.0027466624754010995,
+              0.0024295736622277266,
+              0.0012648134184040044
+            ],
+            "q_mean": [
+              -1.526092529296875,
+              -1.8221543183128837,
+              -1.9361791610717773,
+              1.5943844117313983,
+              -0.02269744873046875,
+              1.3761730194091797
+            ],
+            "wrench_mean": [
+              -0.021264849397590466,
+              1.532777042168646,
+              1.3990596506023787,
+              0.010495314591700031,
+              -0.00046184738955823087,
+              0.006136211512717587
+            ],
+            "rejection_reasons": [
+              "invalid/incomplete decoded frame"
+            ]
+          },
+          {
+            "pose_id": 8,
+            "decoded_count": 1511,
+            "paired_count": 1501,
+            "unpaired_count": 10,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.00457763671875,
+            "observed_duration_s": 2.99684434,
+            "paired_joint_drift_rad": 0.00457763671875,
+            "wrench_std": [
+              0.060701351564872594,
+              0.053075266414311845,
+              0.031005327434804913,
+              0.0034891866009250294,
+              0.0031336192402752192,
+              0.0008473934033740446
+            ],
+            "q_mean": [
+              -1.5109226905370379,
+              -1.6632997073148743,
+              -1.7671658962587766,
+              -1.1211735930623887,
+              -0.049019813537597656,
+              1.3796062469482422
+            ],
+            "wrench_mean": [
+              0.33175119453697144,
+              2.220896422385056,
+              -1.9144440479680371,
+              0.018672551632244808,
+              -0.04337941372418373,
+              0.007186875416389227
+            ],
+            "rejection_reasons": [
+              "invalid/incomplete decoded frame"
+            ]
+          },
+          {
+            "pose_id": 9,
+            "decoded_count": 1508,
+            "paired_count": 1500,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0152587890625,
+            "observed_duration_s": 2.993121264,
+            "paired_joint_drift_rad": 0.0152587890625,
+            "wrench_std": [
+              0.05635420614862436,
+              0.0478475888984646,
+              0.034863770082794385,
+              0.0033355305258517113,
+              0.003667325319630061,
+              0.0011355016023277351
+            ],
+            "q_mean": [
+              -1.5150299072265625,
+              -1.6216284434000652,
+              -2.1787165959676105,
+              0.49985427856445314,
+              -0.038338661193847656,
+              1.3796062469482422
+            ],
+            "wrench_mean": [
+              -1.2168206279999847,
+              1.7407452600000306,
+              -0.4389719940000094,
+              0.013858333333333282,
+              -0.09636499999999891,
+              0.0042883333333332985
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 10,
+            "decoded_count": 1504,
+            "paired_count": 1495,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.007630348205566406,
+            "observed_duration_s": 2.984506513,
+            "paired_joint_drift_rad": 0.007630348205566406,
+            "wrench_std": [
+              0.04612041158133341,
+              0.038885099195091935,
+              0.028577974565756715,
+              0.0019317747176634187,
+              0.0024853211640253814,
+              0.0005364114779087814
+            ],
+            "q_mean": [
+              -1.9708938598632812,
+              -1.597890611476324,
+              -1.844625473022461,
+              0.28461821182914404,
+              -0.4006381146485192,
+              1.3796062469482422
+            ],
+            "wrench_mean": [
+              -1.3882180214046491,
+              1.7571422648829762,
+              -0.31320409966554713,
+              0.009339464882943117,
+              -0.09378260869565216,
+              0.005095317725752427
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 11,
+            "decoded_count": 1504,
+            "paired_count": 1496,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.026703834533691406,
+            "observed_duration_s": 2.986330271,
+            "paired_joint_drift_rad": 0.026703834533691406,
+            "wrench_std": [
+              0.16188212145079175,
+              0.23286365263721082,
+              0.10362221881552862,
+              0.004225196142867418,
+              0.005110493030966795,
+              0.0059320824879287165
+            ],
+            "q_mean": [
+              -1.9708938598632812,
+              -1.5869581667497197,
+              -1.122234548476928,
+              -0.40997304763385956,
+              -0.336537310146393,
+              1.3796062469482422
+            ],
+            "wrench_mean": [
+              2.209323477272697,
+              2.7000018409091204,
+              0.3492137045454523,
+              0.007411430481283465,
+              -0.06710895721925025,
+              -0.0036848262032085333
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 12,
+            "decoded_count": 1507,
+            "paired_count": 1499,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0,
+            "observed_duration_s": 2.991338296,
+            "paired_joint_drift_rad": 0.0,
+            "wrench_std": [
+              0.0845347234609312,
+              0.07338472938028928,
+              0.03534184077961707,
+              0.0018041602204422285,
+              0.0017920262725164744,
+              0.0020915511930508592
+            ],
+            "q_mean": [
+              -1.5428781509399414,
+              -1.421187400817871,
+              -0.9023799896240234,
+              -0.4476613998413086,
+              0.03070831298828125,
+              1.3796062469482422
+            ],
+            "wrench_mean": [
+              1.509741330220127,
+              1.9024462975317111,
+              -0.05003099999999916,
+              0.00990160106737816,
+              -0.07960306871247418,
+              0.0191761174116075
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 13,
+            "decoded_count": 1509,
+            "paired_count": 1500,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0064849853515625,
+            "observed_duration_s": 2.99528246,
+            "paired_joint_drift_rad": 0.0064849853515625,
+            "wrench_std": [
+              0.057134107156956146,
+              0.042487955948354875,
+              0.028853889763410138,
+              0.002198133046221007,
+              0.0027478653331065553,
+              0.0012307811431047403
+            ],
+            "q_mean": [
+              -0.9927902221679688,
+              -1.6898082097371419,
+              -1.0294113159179688,
+              -0.46791812324523924,
+              0.4571274439493815,
+              1.3761730194091797
+            ],
+            "wrench_mean": [
+              -1.1659891319999927,
+              1.7659942380000266,
+              -0.20659467600000145,
+              0.022223333333333477,
+              -0.0931916666666671,
+              0.008513333333333362
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 14,
+            "decoded_count": 1508,
+            "paired_count": 1498,
+            "unpaired_count": 10,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0026712417602539062,
+            "observed_duration_s": 2.991457137,
+            "paired_joint_drift_rad": 0.0026712417602539062,
+            "wrench_std": [
+              0.34747774901782613,
+              0.1770073135681482,
+              0.061253971862172525,
+              0.002014510089038969,
+              0.003292341278280858,
+              0.006032639402377017
+            ],
+            "q_mean": [
+              -0.9931716918945312,
+              -1.9703416945300847,
+              -0.7383460998535156,
+              -1.0758079521169013,
+              0.5350198745727539,
+              1.3681481492535295
+            ],
+            "wrench_mean": [
+              0.6418529759679567,
+              2.2417762229639906,
+              -0.25259309279038755,
+              0.02679739652870531,
+              -0.09547897196261564,
+              -0.014382510013351037
+            ],
+            "rejection_reasons": [
+              "wrench noise"
+            ]
+          },
+          {
+            "pose_id": 15,
+            "decoded_count": 1510,
+            "paired_count": 1502,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0217437744140625,
+            "observed_duration_s": 2.997745452,
+            "paired_joint_drift_rad": 0.0217437744140625,
+            "wrench_std": [
+              0.12489066709884562,
+              0.12551181970530548,
+              0.08301698109412287,
+              0.002667859976250263,
+              0.004727498288975804,
+              0.0032004259384560254
+            ],
+            "q_mean": [
+              -1.5705809294780624,
+              -2.2489985022817884,
+              -0.529296875,
+              -1.5466644030595111,
+              -0.023324765790794566,
+              1.3685436248779297
+            ],
+            "wrench_mean": [
+              -1.0754666424767079,
+              1.9017442629826915,
+              -0.3635408348868161,
+              0.012844540612516503,
+              -0.09446404793608415,
+              0.002215379494007962
+            ],
+            "rejection_reasons": []
+          }
+        ],
+        "accepted_poses": 12,
+        "purpose": "calibration",
+        "feedback_freshness": "unverified_sdk_cache",
+        "csv_sha256": "809e9f4b443433acffbd8cb27dcf8b332fb0c8b1aff55d1c5e1f38d5cc81d1ee"
+      },
+      {
+        "schema_version": 1,
+        "sensor_config": {
+          "schema_version": 1,
+          "sensor_model": "HKVL-56A",
+          "sensor_serial": "not_visible_user_reported",
+          "firmware": null,
+          "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+          "measured_downstream_mass_kg": null,
+          "can_interface": "can0",
+          "can_id": 10,
+          "bitrate": 1000000,
+          "protocol": {
+            "verified": false,
+            "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+            "decoder_module": "force_sensor_calibration.hkvl56a",
+            "decoder_version": "hkvl56a-observed-sequence-v2",
+            "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+            "pairing_verified": false,
+            "force_scale_N_per_count": [
+              0.050031,
+              0.050031,
+              0.050031
+            ],
+            "torque_scale_Nm_per_count": [
+              0.0025,
+              0.0025,
+              0.0025
+            ],
+            "max_pair_interval_s": 0.02,
+            "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+          },
+          "R_link6_sensor": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "installation_rotation_verified": false,
+          "origin_link6_m": null,
+          "gravity_linear_m_s2": [
+            0,
+            0,
+            -9.80665
+          ],
+          "press_direction_linear": [
+            0,
+            1,
+            0
+          ],
+          "reaction_sign_verified": false,
+          "joint_mapping_verified": false,
+          "max_pair_skew_s": 0.03,
+          "max_live_age_s": 0.05,
+          "min_pose_samples": 30,
+          "max_pose_force_std_N": 0.3,
+          "max_pose_torque_std_Nm": 0.03,
+          "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+          "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+        },
+        "diagnostic_only": true,
+        "capture_sensor_config": {
+          "schema_version": 1,
+          "sensor_model": "HKVL-56A",
+          "sensor_serial": "not_visible_user_reported",
+          "firmware": null,
+          "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+          "measured_downstream_mass_kg": null,
+          "can_interface": "can0",
+          "can_id": 10,
+          "bitrate": 1000000,
+          "protocol": {
+            "verified": false,
+            "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+            "decoder_module": "force_sensor_calibration.hkvl56a",
+            "decoder_version": "hkvl56a-observed-sequence-v2",
+            "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+            "pairing_verified": false,
+            "force_scale_N_per_count": [
+              0.050031,
+              0.050031,
+              0.050031
+            ],
+            "torque_scale_Nm_per_count": [
+              0.0025,
+              0.0025,
+              0.0025
+            ],
+            "max_pair_interval_s": 0.02,
+            "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+          },
+          "R_link6_sensor": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "installation_rotation_verified": false,
+          "origin_link6_m": null,
+          "gravity_linear_m_s2": [
+            0,
+            0,
+            -9.80665
+          ],
+          "press_direction_linear": [
+            0,
+            1,
+            0
+          ],
+          "reaction_sign_verified": false,
+          "joint_mapping_verified": false,
+          "max_pair_skew_s": 0.03,
+          "max_live_age_s": 0.05,
+          "min_pose_samples": 30,
+          "max_pose_force_std_N": 0.3,
+          "max_pose_torque_std_Nm": 0.03,
+          "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+          "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+        },
+        "raw_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/raw/ft_raw_20261111T063226_533076Z.jsonl",
+        "raw_sha256": "e3fb208eed1de90de9c7c2391fee24b341474f52da78380e57b9aaeefe4f811d",
+        "decoded_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/decoded/ft_decoded_20261111T063505_426785Z.jsonl",
+        "decoded_sha256": "752c36ef3286e7f0dedefddf362e5470f9d3fbcd864aefd0b8dbbb6d262fc604",
+        "model_sha256": "e16dc7dd555b924aac5cbd6b51ca9e663fca81e6dda92e2abbba8a73d7013f03",
+        "paired_path": "/home/duct/metrocleanerbot-version-damiao/force_sensor_calibration/data/decoded/ft_paired_20261111T063505_741785Z.jsonl",
+        "paired_sha256": "a7420ca2ebe7f5f40f709ef9bf75464daeeaa56675cbc37549b28abac36accbb",
+        "joint_mapping": [
+          {
+            "name": "joint1",
+            "motor_id": 1,
+            "feedback_id": 17,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -160,
+                160
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint2",
+            "motor_id": 2,
+            "feedback_id": 18,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                0
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint3",
+            "motor_id": 3,
+            "feedback_id": 19,
+            "model": "4340P",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                0
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint4",
+            "motor_id": 4,
+            "feedback_id": 20,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -90,
+                100
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint5",
+            "motor_id": 5,
+            "feedback_id": 21,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -90,
+                90
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          },
+          {
+            "name": "joint6",
+            "motor_id": 6,
+            "feedback_id": 22,
+            "model": "4310",
+            "mapping": {
+              "sign": 1,
+              "offset_rad": 0,
+              "status": "candidate_single_pose_visual_match"
+            },
+            "legacy_limits": {
+              "values": [
+                -180,
+                180
+              ],
+              "suspected_unit": "deg",
+              "status": "not_motion_limits"
+            }
+          }
+        ],
+        "poses": [
+          {
+            "pose_id": 0,
+            "decoded_count": 1509,
+            "paired_count": 1499,
+            "unpaired_count": 10,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0194549560546875,
+            "observed_duration_s": 2.994594282,
+            "paired_joint_drift_rad": 0.0194549560546875,
+            "wrench_std": [
+              0.062243960691231656,
+              0.03660852890137897,
+              0.03255811783492765,
+              0.001701255080786709,
+              0.004036807520198774,
+              0.001212794961875169
+            ],
+            "q_mean": [
+              -1.2251091003417969,
+              -1.6617744253666262,
+              -0.4815220543350515,
+              -1.2410216557335425,
+              0.2924013137817383,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.3429935810540061,
+              1.8390647971981564,
+              -0.5497736037358272,
+              0.011864576384255986,
+              -0.09365076717811885,
+              0.006552701801200927
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 1,
+            "decoded_count": 1506,
+            "paired_count": 1497,
+            "unpaired_count": 9,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.0003814697265625,
+            "observed_duration_s": 2.988674412,
+            "paired_joint_drift_rad": 0.0003814697265625,
+            "wrench_std": [
+              0.036221316411500566,
+              0.033548998838342,
+              0.026266910609686774,
+              0.0016655585383400806,
+              0.0016260789097146224,
+              0.0012498524573021988
+            ],
+            "q_mean": [
+              -1.3750286102294922,
+              -1.6561756134033203,
+              -2.2459373474121094,
+              0.6264005379431552,
+              0.2924013137817383,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.0174975250501168,
+              1.8790868236473066,
+              -0.31047961923847256,
+              0.015531062124248434,
+              -0.09917334669338436,
+              0.0037307949231796815
+            ],
+            "rejection_reasons": []
+          },
+          {
+            "pose_id": 2,
+            "decoded_count": 1508,
+            "paired_count": 1500,
+            "unpaired_count": 8,
+            "device_loss_known": false,
+            "joint_drift_rad": 0.003814697265625,
+            "observed_duration_s": 2.993163183,
+            "paired_joint_drift_rad": 0.003814697265625,
+            "wrench_std": [
+              0.045118926179651506,
+              0.03416791313806558,
+              0.026736076238171536,
+              0.0017602674986111292,
+              0.0023784915854848272,
+              0.0008618197800777978
+            ],
+            "q_mean": [
+              -0.9534978866577148,
+              -1.905739974975586,
+              -0.9084844589233398,
+              -0.7900288263956706,
+              0.3179597854614258,
+              1.3799877166748047
+            ],
+            "wrench_mean": [
+              -1.2780585719999775,
+              1.7230676400000318,
+              -0.1010959739999995,
+              0.021325000000000087,
+              -0.0900333333333353,
+              0.007840000000000116
+            ],
+            "rejection_reasons": []
+          }
+        ],
+        "accepted_poses": 3,
+        "purpose": "calibration",
+        "feedback_freshness": "unverified_sdk_cache",
+        "csv_sha256": "515f739476c01763cb418726fbb51219bedf6ab32cf6b5570f1bb7fe73b461e5"
+      }
+    ],
+    "diagnostic_only": true,
+    "csv_sha256": "ec2550a7befc067e0afde0aa72c3cdcfb41d8cb2c07a9479881d2362c1b93de9",
+    "poses": [
+      {
+        "pose_id": 0,
+        "decoded_count": 1503,
+        "paired_count": 1494,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0,
+        "observed_duration_s": 2.983058753,
+        "paired_joint_drift_rad": 0.0,
+        "wrench_std": [
+          0.030298732172101626,
+          0.023723844529520074,
+          0.02576068175037408,
+          0.00022383028925309292,
+          0.0001119151446265471,
+          0.0005570379289266859
+        ],
+        "q_mean": [
+          0.02994537353515625,
+          -0.046730995178222656,
+          -0.034523963928222656,
+          0.00782012939453125,
+          -0.040246009826660156,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.2597497710843166,
+          1.7365512289156917,
+          -0.3736920542168619,
+          0.012489959839357082,
+          -0.09500502008032032,
+          0.004891231593038742
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 0,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 1,
+        "decoded_count": 1511,
+        "paired_count": 1502,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0179290771484375,
+        "observed_duration_s": 2.998120532,
+        "paired_joint_drift_rad": 0.0179290771484375,
+        "wrench_std": [
+          0.058369765065228556,
+          0.040191919931556394,
+          0.03264890128708581,
+          0.0024108140263115274,
+          0.004033972253274848,
+          0.0005545483154582715
+        ],
+        "q_mean": [
+          -0.07686710357666016,
+          -1.7538797401397745,
+          -0.9847308487771513,
+          0.05378183575667014,
+          -0.02269744873046875,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.0872915459387549,
+          1.6866975679094631,
+          0.6736530918774825,
+          0.008308921438082597,
+          -0.06242676431424747,
+          0.007519973368841696
+        ],
+        "rejection_reasons": [
+          "invalid/incomplete decoded frame",
+          "observed counter discontinuity"
+        ],
+        "source_session": 0,
+        "source_pose_id": 1,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 2,
+        "decoded_count": 1510,
+        "paired_count": 1501,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0011444091796875,
+        "observed_duration_s": 2.997528243,
+        "paired_joint_drift_rad": 0.0011444091796875,
+        "wrench_std": [
+          0.054520316924924386,
+          0.043905380222515215,
+          0.02679750641460389,
+          0.002174566016389777,
+          0.0026583979464662225,
+          0.000976530300401659
+        ],
+        "q_mean": [
+          -0.9100103378295898,
+          -1.484893798828125,
+          -1.3540477752685547,
+          -0.08146151378105514,
+          0.01201629638671875,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.1768784463690782,
+          1.8485471212525195,
+          -0.4068810239840103,
+          0.014701865423051314,
+          -0.09624083944037166,
+          0.005469686875416348
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 2,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 3,
+        "decoded_count": 1510,
+        "paired_count": 1501,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0019073486328125,
+        "observed_duration_s": 2.996406124,
+        "paired_joint_drift_rad": 0.0019073486328125,
+        "wrench_std": [
+          0.045413640410638716,
+          0.03490520046727859,
+          0.02743158820617417,
+          0.0019925748240635695,
+          0.002420302602575078,
+          0.0008498157231680523
+        ],
+        "q_mean": [
+          -0.9405279159545898,
+          -1.6795580436355824,
+          -1.4223318099975586,
+          -0.2564120842249373,
+          0.5605783462524414,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.2237095956029158,
+          1.9866073491006124,
+          -0.4830441385742955,
+          0.012889740173217656,
+          -0.0950699533644229,
+          0.007819786808794261
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 3,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 4,
+        "decoded_count": 1506,
+        "paired_count": 1498,
+        "unpaired_count": 8,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.01220703125,
+        "observed_duration_s": 2.989344727,
+        "paired_joint_drift_rad": 0.01220703125,
+        "wrench_std": [
+          0.05612448053800252,
+          0.05383591519684697,
+          0.035351363369231927,
+          0.0036242152915650495,
+          0.00389161963663593,
+          0.000616632392598369
+        ],
+        "q_mean": [
+          -1.140229160222256,
+          -1.5638108565428546,
+          -1.4147207504598416,
+          -0.20016394820168754,
+          0.5530933397952641,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.310892356475276,
+          1.9806999032042742,
+          -0.5078580680907967,
+          0.01054739652870484,
+          -0.09402870493991966,
+          0.007560080106809224
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 4,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 5,
+        "decoded_count": 1508,
+        "paired_count": 1500,
+        "unpaired_count": 8,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.022125244140625,
+        "observed_duration_s": 2.993828075,
+        "paired_joint_drift_rad": 0.022125244140625,
+        "wrench_std": [
+          0.05122327451086123,
+          0.037304327971220325,
+          0.0336161164460913,
+          0.002212426395511412,
+          0.003431541198936665,
+          0.0007308651646431755
+        ],
+        "q_mean": [
+          -1.526092529296875,
+          -1.445002810160319,
+          -1.429579734802246,
+          0.06505069732666016,
+          0.044442176818847656,
+          1.3761730194091797
+        ],
+        "wrench_mean": [
+          -1.4334882119999748,
+          1.7607576600000236,
+          -0.3565209059999912,
+          0.012948333333333216,
+          -0.09220500000000087,
+          0.007331666666666826
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 5,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 6,
+        "decoded_count": 1506,
+        "paired_count": 1497,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0030517578125,
+        "observed_duration_s": 2.989250075,
+        "paired_joint_drift_rad": 0.0030517578125,
+        "wrench_std": [
+          0.03927177859440323,
+          0.03571982911076165,
+          0.028567059477862693,
+          0.0019480125052886617,
+          0.002022915150820733,
+          0.0012284145045518625
+        ],
+        "q_mean": [
+          -1.5264739990234375,
+          -1.806859016418457,
+          -2.390897750854492,
+          0.6830432480306886,
+          -0.02651214599609375,
+          1.3761730194091797
+        ],
+        "wrench_mean": [
+          -1.0827350080160396,
+          1.8184614168336948,
+          -0.22101202605210638,
+          0.015018370073480287,
+          -0.09818637274548878,
+          0.0039812959251836946
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 6,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 7,
+        "decoded_count": 1504,
+        "paired_count": 1494,
+        "unpaired_count": 10,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0148773193359375,
+        "observed_duration_s": 2.983545716,
+        "paired_joint_drift_rad": 0.0148773193359375,
+        "wrench_std": [
+          0.04482210669051655,
+          0.04145360731368844,
+          0.03181263769129973,
+          0.0027466624754010995,
+          0.0024295736622277266,
+          0.0012648134184040044
+        ],
+        "q_mean": [
+          -1.526092529296875,
+          -1.8221543183128837,
+          -1.9361791610717773,
+          1.5943844117313983,
+          -0.02269744873046875,
+          1.3761730194091797
+        ],
+        "wrench_mean": [
+          -0.021264849397590466,
+          1.532777042168646,
+          1.3990596506023787,
+          0.010495314591700031,
+          -0.00046184738955823087,
+          0.006136211512717587
+        ],
+        "rejection_reasons": [
+          "invalid/incomplete decoded frame"
+        ],
+        "source_session": 0,
+        "source_pose_id": 7,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 8,
+        "decoded_count": 1511,
+        "paired_count": 1501,
+        "unpaired_count": 10,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.00457763671875,
+        "observed_duration_s": 2.99684434,
+        "paired_joint_drift_rad": 0.00457763671875,
+        "wrench_std": [
+          0.060701351564872594,
+          0.053075266414311845,
+          0.031005327434804913,
+          0.0034891866009250294,
+          0.0031336192402752192,
+          0.0008473934033740446
+        ],
+        "q_mean": [
+          -1.5109226905370379,
+          -1.6632997073148743,
+          -1.7671658962587766,
+          -1.1211735930623887,
+          -0.049019813537597656,
+          1.3796062469482422
+        ],
+        "wrench_mean": [
+          0.33175119453697144,
+          2.220896422385056,
+          -1.9144440479680371,
+          0.018672551632244808,
+          -0.04337941372418373,
+          0.007186875416389227
+        ],
+        "rejection_reasons": [
+          "invalid/incomplete decoded frame"
+        ],
+        "source_session": 0,
+        "source_pose_id": 8,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 9,
+        "decoded_count": 1508,
+        "paired_count": 1500,
+        "unpaired_count": 8,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0152587890625,
+        "observed_duration_s": 2.993121264,
+        "paired_joint_drift_rad": 0.0152587890625,
+        "wrench_std": [
+          0.05635420614862436,
+          0.0478475888984646,
+          0.034863770082794385,
+          0.0033355305258517113,
+          0.003667325319630061,
+          0.0011355016023277351
+        ],
+        "q_mean": [
+          -1.5150299072265625,
+          -1.6216284434000652,
+          -2.1787165959676105,
+          0.49985427856445314,
+          -0.038338661193847656,
+          1.3796062469482422
+        ],
+        "wrench_mean": [
+          -1.2168206279999847,
+          1.7407452600000306,
+          -0.4389719940000094,
+          0.013858333333333282,
+          -0.09636499999999891,
+          0.0042883333333332985
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 9,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 10,
+        "decoded_count": 1504,
+        "paired_count": 1495,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.007630348205566406,
+        "observed_duration_s": 2.984506513,
+        "paired_joint_drift_rad": 0.007630348205566406,
+        "wrench_std": [
+          0.04612041158133341,
+          0.038885099195091935,
+          0.028577974565756715,
+          0.0019317747176634187,
+          0.0024853211640253814,
+          0.0005364114779087814
+        ],
+        "q_mean": [
+          -1.9708938598632812,
+          -1.597890611476324,
+          -1.844625473022461,
+          0.28461821182914404,
+          -0.4006381146485192,
+          1.3796062469482422
+        ],
+        "wrench_mean": [
+          -1.3882180214046491,
+          1.7571422648829762,
+          -0.31320409966554713,
+          0.009339464882943117,
+          -0.09378260869565216,
+          0.005095317725752427
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 10,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 11,
+        "decoded_count": 1509,
+        "paired_count": 1500,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0064849853515625,
+        "observed_duration_s": 2.99528246,
+        "paired_joint_drift_rad": 0.0064849853515625,
+        "wrench_std": [
+          0.057134107156956146,
+          0.042487955948354875,
+          0.028853889763410138,
+          0.002198133046221007,
+          0.0027478653331065553,
+          0.0012307811431047403
+        ],
+        "q_mean": [
+          -0.9927902221679688,
+          -1.6898082097371419,
+          -1.0294113159179688,
+          -0.46791812324523924,
+          0.4571274439493815,
+          1.3761730194091797
+        ],
+        "wrench_mean": [
+          -1.1659891319999927,
+          1.7659942380000266,
+          -0.20659467600000145,
+          0.022223333333333477,
+          -0.0931916666666671,
+          0.008513333333333362
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 13,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 12,
+        "decoded_count": 1510,
+        "paired_count": 1502,
+        "unpaired_count": 8,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0217437744140625,
+        "observed_duration_s": 2.997745452,
+        "paired_joint_drift_rad": 0.0217437744140625,
+        "wrench_std": [
+          0.12489066709884562,
+          0.12551181970530548,
+          0.08301698109412287,
+          0.002667859976250263,
+          0.004727498288975804,
+          0.0032004259384560254
+        ],
+        "q_mean": [
+          -1.5705809294780624,
+          -2.2489985022817884,
+          -0.529296875,
+          -1.5466644030595111,
+          -0.023324765790794566,
+          1.3685436248779297
+        ],
+        "wrench_mean": [
+          -1.0754666424767079,
+          1.9017442629826915,
+          -0.3635408348868161,
+          0.012844540612516503,
+          -0.09446404793608415,
+          0.002215379494007962
+        ],
+        "rejection_reasons": [],
+        "source_session": 0,
+        "source_pose_id": 15,
+        "source_raw_sha256": "afc5e4742ef15de4685c3f27b87348be783f2f60eb8fe31861d435bcfac85b24"
+      },
+      {
+        "pose_id": 13,
+        "decoded_count": 1509,
+        "paired_count": 1499,
+        "unpaired_count": 10,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0194549560546875,
+        "observed_duration_s": 2.994594282,
+        "paired_joint_drift_rad": 0.0194549560546875,
+        "wrench_std": [
+          0.062243960691231656,
+          0.03660852890137897,
+          0.03255811783492765,
+          0.001701255080786709,
+          0.004036807520198774,
+          0.001212794961875169
+        ],
+        "q_mean": [
+          -1.2251091003417969,
+          -1.6617744253666262,
+          -0.4815220543350515,
+          -1.2410216557335425,
+          0.2924013137817383,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.3429935810540061,
+          1.8390647971981564,
+          -0.5497736037358272,
+          0.011864576384255986,
+          -0.09365076717811885,
+          0.006552701801200927
+        ],
+        "rejection_reasons": [],
+        "source_session": 1,
+        "source_pose_id": 0,
+        "source_raw_sha256": "e3fb208eed1de90de9c7c2391fee24b341474f52da78380e57b9aaeefe4f811d"
+      },
+      {
+        "pose_id": 14,
+        "decoded_count": 1506,
+        "paired_count": 1497,
+        "unpaired_count": 9,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.0003814697265625,
+        "observed_duration_s": 2.988674412,
+        "paired_joint_drift_rad": 0.0003814697265625,
+        "wrench_std": [
+          0.036221316411500566,
+          0.033548998838342,
+          0.026266910609686774,
+          0.0016655585383400806,
+          0.0016260789097146224,
+          0.0012498524573021988
+        ],
+        "q_mean": [
+          -1.3750286102294922,
+          -1.6561756134033203,
+          -2.2459373474121094,
+          0.6264005379431552,
+          0.2924013137817383,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.0174975250501168,
+          1.8790868236473066,
+          -0.31047961923847256,
+          0.015531062124248434,
+          -0.09917334669338436,
+          0.0037307949231796815
+        ],
+        "rejection_reasons": [],
+        "source_session": 1,
+        "source_pose_id": 1,
+        "source_raw_sha256": "e3fb208eed1de90de9c7c2391fee24b341474f52da78380e57b9aaeefe4f811d"
+      },
+      {
+        "pose_id": 15,
+        "decoded_count": 1508,
+        "paired_count": 1500,
+        "unpaired_count": 8,
+        "device_loss_known": false,
+        "joint_drift_rad": 0.003814697265625,
+        "observed_duration_s": 2.993163183,
+        "paired_joint_drift_rad": 0.003814697265625,
+        "wrench_std": [
+          0.045118926179651506,
+          0.03416791313806558,
+          0.026736076238171536,
+          0.0017602674986111292,
+          0.0023784915854848272,
+          0.0008618197800777978
+        ],
+        "q_mean": [
+          -0.9534978866577148,
+          -1.905739974975586,
+          -0.9084844589233398,
+          -0.7900288263956706,
+          0.3179597854614258,
+          1.3799877166748047
+        ],
+        "wrench_mean": [
+          -1.2780585719999775,
+          1.7230676400000318,
+          -0.1010959739999995,
+          0.021325000000000087,
+          -0.0900333333333353,
+          0.007840000000000116
+        ],
+        "rejection_reasons": [],
+        "source_session": 1,
+        "source_pose_id": 2,
+        "source_raw_sha256": "e3fb208eed1de90de9c7c2391fee24b341474f52da78380e57b9aaeefe4f811d"
+      }
+    ],
+    "excluded_original_pose_ids": [
+      11,
+      12,
+      14
+    ],
+    "exclusion_reason": "Suspected downstream support/contact, discussed with user; original raw preserved",
+    "included_pose_count": 16,
+    "quality_accepted_pose_count": 13,
+    "sensor_config": {
+      "schema_version": 1,
+      "sensor_model": "HKVL-56A",
+      "sensor_serial": "not_visible_user_reported",
+      "firmware": null,
+      "tool_assembly_id": "B601_current_fixed_pad_user_reported_20261111",
+      "measured_downstream_mass_kg": null,
+      "can_interface": "can0",
+      "can_id": 10,
+      "bitrate": 1000000,
+      "protocol": {
+        "verified": false,
+        "document": "User supplied model/scales/frame markers on 2026-11-11; manufacturer pairing document pending",
+        "decoder_module": "force_sensor_calibration.hkvl56a",
+        "decoder_version": "hkvl56a-observed-sequence-v2",
+        "note": "Standard CAN 0x00A DLC7; 12-bit signed. Layout follows existing project. Pair order/sequence must be checked from capture; only diagnostic decoding enabled.",
+        "pairing_verified": false,
+        "force_scale_N_per_count": [
+          0.050031,
+          0.050031,
+          0.050031
+        ],
+        "torque_scale_Nm_per_count": [
+          0.0025,
+          0.0025,
+          0.0025
+        ],
+        "max_pair_interval_s": 0.02,
+        "counter_evidence": "User candump and live 2026-11-11 capture: matching byte0 head/tail, ascending modulo 256; manufacturer reset/checksum semantics unknown"
+      },
+      "R_link6_sensor": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "installation_rotation_verified": false,
+      "origin_link6_m": null,
+      "gravity_linear_m_s2": [
+        0,
+        0,
+        -9.80665
+      ],
+      "press_direction_linear": [
+        0,
+        1,
+        0
+      ],
+      "reaction_sign_verified": false,
+      "joint_mapping_verified": false,
+      "max_pair_skew_s": 0.03,
+      "max_live_age_s": 0.05,
+      "min_pose_samples": 30,
+      "max_pose_force_std_N": 0.3,
+      "max_pose_torque_std_Nm": 0.03,
+      "note": "Noise limits are provisional acquisition gates, not proof of 6 N control performance.",
+      "installation_description": "User: Z toward end effector, X upward, Y right; relation to link6 and viewing direction still to verify"
+    },
+    "model_sha256": "e16dc7dd555b924aac5cbd6b51ca9e663fca81e6dda92e2abbba8a73d7013f03",
+    "joint_mapping": [
+      {
+        "name": "joint1",
+        "motor_id": 1,
+        "feedback_id": 17,
+        "model": "4340P",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -160,
+            160
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      },
+      {
+        "name": "joint2",
+        "motor_id": 2,
+        "feedback_id": 18,
+        "model": "4340P",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -180,
+            0
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      },
+      {
+        "name": "joint3",
+        "motor_id": 3,
+        "feedback_id": 19,
+        "model": "4340P",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -180,
+            0
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      },
+      {
+        "name": "joint4",
+        "motor_id": 4,
+        "feedback_id": 20,
+        "model": "4310",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -90,
+            100
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      },
+      {
+        "name": "joint5",
+        "motor_id": 5,
+        "feedback_id": 21,
+        "model": "4310",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -90,
+            90
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      },
+      {
+        "name": "joint6",
+        "motor_id": 6,
+        "feedback_id": 22,
+        "model": "4310",
+        "mapping": {
+          "sign": 1,
+          "offset_rad": 0,
+          "status": "candidate_single_pose_visual_match"
+        },
+        "legacy_limits": {
+          "values": [
+            -180,
+            180
+          ],
+          "suspected_unit": "deg",
+          "status": "not_motion_limits"
+        }
+      }
+    ]
+  },
+  "parameters": {
+    "mass_kg": 0.16642549078273072,
+    "com_sensor_m": [
+      -0.005923492134950346,
+      -7.929537334794871e-05,
+      0.05606807023094919
+    ],
+    "bias_sensor": [
+      0.34587054185851396,
+      2.104273942668791,
+      -0.42031199966369837,
+      -0.0013460954266590723,
+      -0.005482229752295247,
+      0.005006587793795762
+    ]
+  },
+  "design_matrices": {
+    "force": {
+      "rank": 4,
+      "condition_number": 18.44953363353622,
+      "singular_values": [
+        34.097345707229834,
+        3.464101615137755,
+        3.4641016151377544,
+        1.8481413343289155
+      ]
+    },
+    "torque": {
+      "rank": 6,
+      "condition_number": 30.633940286293537,
+      "singular_values": [
+        34.07807054253206,
+        30.516928336997772,
+        15.324756364229167,
+        3.4641016151377544,
+        1.8454699550676112,
+        1.1124285751049636
+      ]
+    }
+  },
+  "pose_ids": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+  ],
+  "pose_q_rad": [
+    [
+      0.02994537353515625,
+      -0.046730995178222656,
+      -0.034523963928222656,
+      0.00782012939453125,
+      -0.040246009826660156,
+      1.3799877166748047
+    ],
+    [
+      -0.07686710357666016,
+      -1.7538797401397745,
+      -0.9847308487771513,
+      0.05378183575667014,
+      -0.02269744873046875,
+      1.3799877166748047
+    ],
+    [
+      -0.9100103378295898,
+      -1.484893798828125,
+      -1.3540477752685547,
+      -0.08146151378105514,
+      0.01201629638671875,
+      1.3799877166748047
+    ],
+    [
+      -0.9405279159545898,
+      -1.6795580436355824,
+      -1.4223318099975586,
+      -0.2564120842249373,
+      0.5605783462524414,
+      1.3799877166748047
+    ],
+    [
+      -1.140229160222256,
+      -1.5638108565428546,
+      -1.4147207504598416,
+      -0.20016394820168754,
+      0.5530933397952641,
+      1.3799877166748047
+    ],
+    [
+      -1.526092529296875,
+      -1.445002810160319,
+      -1.429579734802246,
+      0.06505069732666016,
+      0.044442176818847656,
+      1.3761730194091797
+    ],
+    [
+      -1.5264739990234375,
+      -1.806859016418457,
+      -2.390897750854492,
+      0.6830432480306886,
+      -0.02651214599609375,
+      1.3761730194091797
+    ],
+    [
+      -1.526092529296875,
+      -1.8221543183128837,
+      -1.9361791610717773,
+      1.5943844117313983,
+      -0.02269744873046875,
+      1.3761730194091797
+    ],
+    [
+      -1.5109226905370379,
+      -1.6632997073148743,
+      -1.7671658962587766,
+      -1.1211735930623887,
+      -0.049019813537597656,
+      1.3796062469482422
+    ],
+    [
+      -1.5150299072265625,
+      -1.6216284434000652,
+      -2.1787165959676105,
+      0.49985427856445314,
+      -0.038338661193847656,
+      1.3796062469482422
+    ],
+    [
+      -1.9708938598632812,
+      -1.597890611476324,
+      -1.844625473022461,
+      0.28461821182914404,
+      -0.4006381146485192,
+      1.3796062469482422
+    ],
+    [
+      -0.9927902221679688,
+      -1.6898082097371419,
+      -1.0294113159179688,
+      -0.46791812324523924,
+      0.4571274439493815,
+      1.3761730194091797
+    ],
+    [
+      -1.5705809294780624,
+      -2.2489985022817884,
+      -0.529296875,
+      -1.5466644030595111,
+      -0.023324765790794566,
+      1.3685436248779297
+    ],
+    [
+      -1.2251091003417969,
+      -1.6617744253666262,
+      -0.4815220543350515,
+      -1.2410216557335425,
+      0.2924013137817383,
+      1.3799877166748047
+    ],
+    [
+      -1.3750286102294922,
+      -1.6561756134033203,
+      -2.2459373474121094,
+      0.6264005379431552,
+      0.2924013137817383,
+      1.3799877166748047
+    ],
+    [
+      -0.9534978866577148,
+      -1.905739974975586,
+      -0.9084844589233398,
+      -0.7900288263956706,
+      0.3179597854614258,
+      1.3799877166748047
+    ]
+  ],
+  "split_seed": 20261111,
+  "statistics": {
+    "train": {
+      "axis_rmse": [
+        0.2082635404668664,
+        0.21747459948467554,
+        0.07624129208315068,
+        0.0051897241037596594,
+        0.002316174827920669,
+        0.0014519972897212405
+      ],
+      "axis_mean": [
+        -7.586524001605236e-16,
+        3.1456319031046104e-16,
+        4.625929269271485e-18,
+        1.214306433183765e-17,
+        -4.7994016168691665e-17,
+        -6.143812310751192e-19
+      ],
+      "force_vector_rmse_N": 0.310614935776312,
+      "torque_vector_rmse_Nm": 0.00586567969087941,
+      "residuals": [
+        [
+          0.23474452928143963,
+          0.1010532988835775,
+          0.052585988572930065,
+          -0.0014099737383529692,
+          -0.004427126212831076,
+          -0.0030815524852126773
+        ],
+        [
+          -0.08394712927599679,
+          0.015694751555550335,
+          -0.034549676852463684,
+          -0.002546593692400458,
+          0.00237827134263148,
+          9.444474896531767e-06
+        ],
+        [
+          -0.21538529273440116,
+          -0.579183430152767,
+          0.19438344888832604,
+          0.012401232948868841,
+          0.003903112713957116,
+          0.00118718789758206
+        ],
+        [
+          0.07757005897079483,
+          0.05437436587402278,
+          -0.06712975030723023,
+          -0.0013324262051382443,
+          -0.0015090097846009731,
+          -0.0012468849660088061
+        ],
+        [
+          -0.048095076686938576,
+          0.1425748318349409,
+          -0.016648623759881076,
+          -0.0030345834918862422,
+          0.002068385670613626,
+          0.0011045214826555317
+        ],
+        [
+          -0.07566651308512662,
+          0.02477337376528843,
+          0.0002532517772389775,
+          -6.610931174362566e-05,
+          0.00036761917261461663,
+          0.0005513648468665772
+        ],
+        [
+          0.032741657907487065,
+          0.19255498425995632,
+          -0.06385752413184603,
+          -0.0031576003751057416,
+          0.0002447011326905252,
+          0.0011026606436289887
+        ],
+        [
+          -0.12831897459627029,
+          -0.06088335532471678,
+          0.05018904761066095,
+          -0.005359317335987447,
+          0.0013948647542931097,
+          -0.0014795296557402566
+        ],
+        [
+          -0.33822057996521826,
+          -0.23373725672321588,
+          -0.10227071416876499,
+          -0.000557631751676866,
+          -0.0026391705887122696,
+          0.0015112398009205245
+        ],
+        [
+          0.514629213584552,
+          0.29559963911108045,
+          0.03951261898696057,
+          0.009862132189743621,
+          0.0008332596000162965,
+          0.00116204514112676
+        ],
+        [
+          0.03318406151233155,
+          0.10672671342896556,
+          -0.0664308039393601,
+          -0.0013590078927630984,
+          -0.0027412714801894056,
+          0.0009932683417684116
+        ],
+        [
+          -0.0032359549126625975,
+          -0.05954791651267888,
+          0.013962737323429564,
+          -0.003440121343557624,
+          0.00012636367951637806,
+          -0.0018137655224836529
+        ]
+      ],
+      "row_indices": [
+        14,
+        13,
+        7,
+        2,
+        4,
+        15,
+        3,
+        10,
+        1,
+        8,
+        11,
+        0
+      ]
+    },
+    "holdout": {
+      "axis_rmse": [
+        0.14727661063833358,
+        0.06452135034374364,
+        0.12428627007042142,
+        0.0028470947914591913,
+        0.002625502232108036,
+        0.0029322250574605126
+      ],
+      "axis_mean": [
+        0.043123899615212014,
+        0.016130164588895823,
+        -0.04469103888719228,
+        -0.0026371456198156368,
+        -0.0013225010711858491,
+        -0.0022920138501614216
+      ],
+      "force_vector_rmse_N": 0.20322519927241592,
+      "torque_vector_rmse_Nm": 0.004857690244340168,
+      "residuals": [
+        [
+          0.15491247981267797,
+          0.11400027233522936,
+          -0.22415518767755,
+          -0.003534311380954119,
+          -0.0022686063520985095,
+          -0.004541181675454165
+        ],
+        [
+          -0.18440424391480814,
+          -0.023180374141957616,
+          -0.06727700571581596,
+          -0.0036557943629094963,
+          0.0019268703751683103,
+          0.0005540441515093112
+        ],
+        [
+          0.16564409222906873,
+          0.02408478456701202,
+          0.038037561951731996,
+          -0.000998091300728747,
+          -0.004272878721192336,
+          -0.0027345495288407812
+        ],
+        [
+          0.036343270333909494,
+          -0.05038402440470047,
+          0.07463047589286487,
+          -0.002360385434670185,
+          -0.0006753895866208615,
+          -0.0024463683478600515
+        ]
+      ],
+      "row_indices": [
+        12,
+        5,
+        6,
+        9
+      ]
+    }
+  },
+  "filter": "none; static pose means only",
+  "limitations": [
+    "Fit residual is not calibration certification",
+    "Installation, protocol, known mass, sign and independent no-contact validation required",
+    "Only gravity/bias; excludes inertial and vibration compensation"
+  ]
+}
